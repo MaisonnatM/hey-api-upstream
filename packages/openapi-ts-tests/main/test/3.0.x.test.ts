@@ -207,6 +207,13 @@ describe(`OpenAPI ${version}`, () => {
     },
     {
       config: createConfig({
+        input: 'discriminator-one-of-nullable.yaml',
+        output: 'discriminator-one-of-nullable',
+      }),
+      description: 'handles nullable discriminated oneOf',
+    },
+    {
+      config: createConfig({
         input: 'discriminator-allof-nested.json',
         output: 'discriminator-allof-nested',
       }),
