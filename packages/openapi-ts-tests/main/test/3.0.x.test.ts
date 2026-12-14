@@ -719,6 +719,14 @@ describe(`OpenAPI ${version}`, () => {
     },
     {
       config: createConfig({
+        input: 'servers-root.yaml',
+        output: 'servers-root',
+        plugins: ['@hey-api/client-fetch', '@hey-api/typescript'],
+      }),
+      description: 'skips baseUrl for root server URL',
+    },
+    {
+      config: createConfig({
         input: 'transformers-all-of.yaml',
         output: 'transformers-all-of',
         plugins: ['@hey-api/client-fetch', '@hey-api/transformers'],
